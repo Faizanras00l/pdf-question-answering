@@ -141,5 +141,3 @@ Built with 🤗 Transformers, Sentence Transformers, FAISS, and Gradio.
 MIT License
 
 ---
-
-> _Made with ❤️ for
